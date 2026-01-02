@@ -1,13 +1,17 @@
 # Simple Movie Website Using React Vite
+## Hasil pengerjaan untuk test kemampuan react js
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## how to clone the project?
 
-## React Compiler
+1. copy url "[https://github.com/handikaa/soal-pengerjaan-javascript.git](https://github.com/handikaa/react-js-simple-movie-website.git)"
+2. open terminal/cmd on your device go to your folder project or folder to clone the project
+3. type "git clone {paste url repository}" and type enter
+4. open code edtior and open project folder in your code editor
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# react-js-simple-movie-website
+## How to run the project?
+1. Install Node.js if you don't have it installed already.
+2. open code editor / IDE
+3. open the folder project after cloning on your folder
+4. run on your terminal direct to folder project (example : /Users/Project/your-project)
+5. run "npm run dev" to running your local server
+6. copy server url to browser
